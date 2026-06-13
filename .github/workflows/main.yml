@@ -9,3 +9,9 @@ jobs:
      steps:
         - name: welcome message
           run: echo "hello"
+
+        - name: check_out the repo
+          uses: actions/checkout@v6.0.3
+          
+        - name: list the repo
+          run: ls -la 
