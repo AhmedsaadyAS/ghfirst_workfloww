@@ -1,0 +1,11 @@
+name: firstworkflow
+on:
+  push: 
+     branches:
+       - main
+jobs:
+   example_job:
+     runs-on: ubuntu-latest
+     steps:
+        - name: welcome message
+          run: echo"hello"
